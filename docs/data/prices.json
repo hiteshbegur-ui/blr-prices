@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated_at": "2026-11-29T14:37:59+00:00",
+ "updated_at": "2026-11-29T16:35:59+00:00",
  "pincode": "560034",
  "platforms": {
   "zepto": {
@@ -17,8 +17,8 @@
   },
   "instamart": {
    "ok": true,
-   "count": 128,
-   "scraped_at": "2026-11-29T14:37:59+00:00"
+   "count": 150,
+   "scraped_at": "2026-11-29T16:35:59+00:00"
   }
  },
  "items": [
@@ -126,17 +126,6 @@
    }
   },
   {
-   "name": "Baby Yelakki Banana",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 68,
-    "unit": "10 Pieces",
-    "mrp": 85
-   }
-  },
-  {
    "name": "Beauty Green Pear",
    "subcategory": "Fruits",
    "zepto": null,
@@ -169,6 +158,17 @@
     "price": 13,
     "unit": "1 Piece",
     "mrp": 16
+   }
+  },
+  {
+   "name": "Bhoomi Farms Organic Bottle Gourd",
+   "subcategory": "Premium Produce",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 46,
+    "unit": "1 Piece",
+    "mrp": 58
    }
   },
   {
@@ -225,9 +225,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 70,
-    "unit": "1 Pack",
-    "mrp": 88
+    "price": 138,
+    "unit": "1 Pack x 2",
+    "mrp": 176
    }
   },
   {
@@ -295,11 +295,11 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 16,
-    "unit": "250 g",
-    "unit_price": 64.0,
+    "price": 30,
+    "unit": "250 g x 2",
+    "unit_price": 60.0,
     "unit_label": "kg",
-    "mrp": 20
+    "mrp": 40
    }
   },
   {
@@ -332,11 +332,11 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 50,
-    "unit": "250 g x 2",
-    "unit_price": 100.0,
+    "price": 26,
+    "unit": "250 g",
+    "unit_price": 104.0,
     "unit_label": "kg",
-    "mrp": 66
+    "mrp": 33
    }
   },
   {
@@ -366,7 +366,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 12,
+    "price": 10,
     "unit": "1 Bunch",
     "mrp": 15
    }
@@ -490,6 +490,17 @@
    }
   },
   {
+   "name": "Green Amaranthus",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 9,
+    "unit": "1 Bunch",
+    "mrp": 38
+   }
+  },
+  {
    "name": "Green Chilli",
    "subcategory": "Fruits",
    "zepto": null,
@@ -606,7 +617,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 83,
+    "price": 43,
     "unit": "1 Piece",
     "mrp": 104
    }
@@ -800,11 +811,11 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 50,
-    "unit": "250 g x 2",
-    "unit_price": 100.0,
+    "price": 26,
+    "unit": "250 g",
+    "unit_price": 104.0,
     "unit_label": "kg",
-    "mrp": 66
+    "mrp": 33
    }
   },
   {
@@ -821,23 +832,12 @@
    }
   },
   {
-   "name": "Mahabaleshwar Mulberry",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 104,
-    "unit": "1 Pack",
-    "mrp": 130
-   }
-  },
-  {
    "name": "Mahabaleshwar Strawberry",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 155,
+    "price": 62,
     "unit": "1 Pack",
     "mrp": 194
    }
@@ -854,14 +854,14 @@
    }
   },
   {
-   "name": "Mint Leaves",
+   "name": "Mint Leaves With Stem",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 30,
-    "unit": "1 Bunch x 2",
-    "mrp": 40
+    "price": 11,
+    "unit": "1 Bunch",
+    "mrp": 20
    }
   },
   {
@@ -918,7 +918,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 33,
+    "price": 15,
     "unit": "1 Bunch",
     "mrp": 41
    }
@@ -929,11 +929,11 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 204,
-    "unit": "1 kg x 3",
-    "unit_price": 68.0,
+    "price": 69,
+    "unit": "1 kg",
+    "unit_price": 69.0,
     "unit_label": "kg",
-    "mrp": 258
+    "mrp": 86
    }
   },
   {
@@ -1029,7 +1029,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 51,
+    "price": 95,
     "unit": "3 Pieces",
     "mrp": 119
    }
@@ -1053,9 +1053,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 84,
-    "unit": "2 Pieces",
-    "mrp": 105
+    "price": 47,
+    "unit": "1 Piece",
+    "mrp": 59
    }
   },
   {
@@ -1305,9 +1305,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 30,
-    "unit": "1 Bunch",
-    "mrp": 38
+    "price": 179,
+    "unit": "2 Pieces",
+    "mrp": 236
    }
   },
   {
@@ -1327,9 +1327,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 106,
-    "unit": "1 Piece",
-    "mrp": 133
+    "price": 210,
+    "unit": "1 Piece x 2",
+    "mrp": 266
    }
   },
   {
@@ -1338,9 +1338,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 63,
-    "unit": "2 Pieces",
-    "mrp": 79
+    "price": 124,
+    "unit": "2 Pieces x 2",
+    "mrp": 158
    }
   },
   {
