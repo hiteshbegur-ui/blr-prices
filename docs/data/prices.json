@@ -1,12 +1,13 @@
 {
  "sample": false,
- "updated_at": "2026-11-30T18:54:11+00:00",
+ "updated_at": "2026-11-30T20:37:28+00:00",
  "pincode": "560034",
  "platforms": {
   "zepto": {
    "ok": false,
    "count": 0,
-   "scraped_at": null
+   "scraped_at": null,
+   "blocked": true
   },
   "blinkit": {
    "ok": false,
