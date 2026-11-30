@@ -1,13 +1,12 @@
 {
  "sample": false,
- "updated_at": "2026-11-30T07:09:49+00:00",
+ "updated_at": "2026-11-30T09:21:10+00:00",
  "pincode": "560034",
  "platforms": {
   "zepto": {
    "ok": false,
    "count": 0,
-   "scraped_at": null,
-   "blocked": true
+   "scraped_at": null
   },
   "blinkit": {
    "ok": false,
@@ -17,8 +16,8 @@
   },
   "instamart": {
    "ok": true,
-   "count": 106,
-   "scraped_at": "2026-11-30T07:09:49+00:00"
+   "count": 124,
+   "scraped_at": "2026-11-30T09:21:10+00:00"
   }
  },
  "items": [
@@ -33,6 +32,17 @@
     "unit_price": 94.0,
     "unit_label": "kg",
     "mrp": 59
+   }
+  },
+  {
+   "name": "Apple Kashmiri",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 99,
+    "unit": "2 Pieces",
+    "mrp": 124
    }
   },
   {
@@ -141,17 +151,6 @@
    }
   },
   {
-   "name": "Chikoo",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 45,
-    "unit": "3 Pieces",
-    "mrp": 56
-   }
-  },
-  {
    "name": "Crispy Green Apple",
    "subcategory": "Fruits",
    "zepto": null,
@@ -221,6 +220,19 @@
    }
   },
   {
+   "name": "Diced Papaya",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 62,
+    "unit": "175 g",
+    "unit_price": 354.3,
+    "unit_label": "kg",
+    "mrp": 78
+   }
+  },
+  {
    "name": "Dried Apricots",
    "subcategory": "Fruits",
    "zepto": null,
@@ -231,19 +243,6 @@
     "unit_price": 1540.0,
     "unit_label": "kg",
     "mrp": 385
-   }
-  },
-  {
-   "name": "Fresh Figs",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 45,
-    "unit": "250 g",
-    "unit_price": 180.0,
-    "unit_label": "kg",
-    "mrp": 56
    }
   },
   {
@@ -299,11 +298,11 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 54,
-    "unit": "200 g",
-    "unit_price": 270.0,
+    "price": 106,
+    "unit": "200 g x 2",
+    "unit_price": 265.0,
     "unit_label": "kg",
-    "mrp": 68
+    "mrp": 136
    }
   },
   {
@@ -394,6 +393,17 @@
    }
   },
   {
+   "name": "Imported Grapefruit",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 99,
+    "unit": "1 Piece",
+    "mrp": 124
+   }
+  },
+  {
    "name": "Imported Litchi",
    "subcategory": "Fruits",
    "zepto": null,
@@ -465,6 +475,28 @@
     "price": 119,
     "unit": "4 Pieces",
     "mrp": 149
+   }
+  },
+  {
+   "name": "Juicy Red Delicious Apple",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 102,
+    "unit": "2 Pieces",
+    "mrp": 128
+   }
+  },
+  {
+   "name": "Karpooravalli Banana",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 36,
+    "unit": "4 Pieces",
+    "mrp": 45
    }
   },
   {
@@ -576,9 +608,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 152,
-    "unit": "1 Piece x 2",
-    "mrp": 192
+    "price": 77,
+    "unit": "1 Piece",
+    "mrp": 96
    }
   },
   {
@@ -592,19 +624,6 @@
     "unit_price": 110.0,
     "unit_label": "kg",
     "mrp": 69
-   }
-  },
-  {
-   "name": "Nagpur Orange Mini Pack",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 44,
-    "unit": "200 g",
-    "unit_price": 220.0,
-    "unit_label": "kg",
-    "mrp": 55
    }
   },
   {
@@ -686,6 +705,32 @@
    }
   },
   {
+   "name": "Ooty Strawberry",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 166,
+    "unit": "180 g",
+    "unit_price": 922.2,
+    "unit_label": "kg",
+    "mrp": 208
+   }
+  },
+  {
+   "name": "Paneer Fruit",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 171,
+    "unit": "250 g",
+    "unit_price": 684.0,
+    "unit_label": "kg",
+    "mrp": 214
+   }
+  },
+  {
    "name": "Papaya",
    "subcategory": "Fruits",
    "zepto": null,
@@ -732,6 +777,19 @@
    }
   },
   {
+   "name": "Pineapple Slices",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 87,
+    "unit": "175 g",
+    "unit_price": 497.1,
+    "unit_label": "kg",
+    "mrp": 109
+   }
+  },
+  {
    "name": "Pluckk Pineapple Peeled",
    "subcategory": "Fruits",
    "zepto": null,
@@ -764,6 +822,30 @@
     "unit_price": 82.0,
     "unit_label": "kg",
     "mrp": 51
+   }
+  },
+  {
+   "name": "Premium Kinnow Orange",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 91,
+    "unit": "3 Pieces",
+    "mrp": 114
+   }
+  },
+  {
+   "name": "Premium Raspberry By Oh Fruits",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 269,
+    "unit": "80 g",
+    "unit_price": 3362.5,
+    "unit_label": "kg",
+    "mrp": 336
    }
   },
   {
@@ -824,6 +906,28 @@
    }
   },
   {
+   "name": "Red Flesh Dragon Fruit Indian",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 84,
+    "unit": "1 Piece",
+    "mrp": 105
+   }
+  },
+  {
+   "name": "Robusta Banana Mini Pack",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 23,
+    "unit": "3 Pieces",
+    "mrp": 29
+   }
+  },
+  {
    "name": "Sam Agri Peeled Pomegranate",
    "subcategory": "Fruits",
    "zepto": null,
@@ -842,9 +946,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 52,
-    "unit": "1 Piece",
-    "mrp": 65
+    "price": 156,
+    "unit": "1 Piece x 3",
+    "mrp": 195
    }
   },
   {
@@ -869,14 +973,40 @@
    }
   },
   {
+   "name": "Superplum Baby Indian Shimla Apple",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 100,
+    "unit": "500 g",
+    "unit_price": 200.0,
+    "unit_label": "kg",
+    "mrp": 125
+   }
+  },
+  {
+   "name": "Superplum Indian Shimla Apple",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 74,
+    "unit": "2 Pieces",
+    "mrp": 93
+   }
+  },
+  {
    "name": "Superplum Nagpur Orange",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 39,
-    "unit": "2 Pieces",
-    "mrp": 49
+    "price": 89,
+    "unit": "500 g",
+    "unit_price": 178.0,
+    "unit_label": "kg",
+    "mrp": 111
    }
   },
   {
@@ -944,9 +1074,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 66,
-    "unit": "1 Piece",
-    "mrp": 82
+    "price": 192,
+    "unit": "1 Piece x 3",
+    "mrp": 246
    }
   },
   {
@@ -994,6 +1124,17 @@
     "price": 155,
     "unit": "1 Piece",
     "mrp": 194
+   }
+  },
+  {
+   "name": "White Flesh Dragon Fruit Imported",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 202,
+    "unit": "1 Piece x 2",
+    "mrp": 256
    }
   },
   {
