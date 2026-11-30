@@ -1,13 +1,12 @@
 {
  "sample": false,
- "updated_at": "2026-11-30T11:00:06+00:00",
+ "updated_at": "2026-11-30T12:55:44+00:00",
  "pincode": "560034",
  "platforms": {
   "zepto": {
    "ok": false,
    "count": 0,
-   "scraped_at": null,
-   "blocked": true
+   "scraped_at": null
   },
   "blinkit": {
    "ok": false,
@@ -17,8 +16,8 @@
   },
   "instamart": {
    "ok": true,
-   "count": 135,
-   "scraped_at": "2026-11-30T11:00:06+00:00"
+   "count": 115,
+   "scraped_at": "2026-11-30T12:55:44+00:00"
   }
  },
  "items": [
@@ -28,9 +27,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 47,
+    "price": 22,
     "unit": "500 g",
-    "unit_price": 94.0,
+    "unit_price": 44.0,
     "unit_label": "kg",
     "mrp": 59
    }
@@ -41,31 +40,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 99,
+    "price": 106,
     "unit": "2 Pieces",
     "mrp": 124
-   }
-  },
-  {
-   "name": "Apple Pink Lady",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 151,
-    "unit": "2 Pieces",
-    "mrp": 189
-   }
-  },
-  {
-   "name": "Apple Red Delicious",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 202,
-    "unit": "2 Pieces x 2",
-    "mrp": 256
    }
   },
   {
@@ -74,7 +51,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 138,
+    "price": 142,
     "unit": "2 Pieces",
     "mrp": 173
    }
@@ -85,7 +62,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 139,
+    "price": 142,
     "unit": "1 Piece",
     "mrp": 174
    }
@@ -96,7 +73,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 24,
+    "price": 26,
     "unit": "4 Pieces",
     "mrp": 30
    }
@@ -107,7 +84,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 64,
+    "price": 66,
     "unit": "10 Pieces",
     "mrp": 80
    }
@@ -118,9 +95,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 46,
+    "price": 49,
     "unit": "500 g",
-    "unit_price": 92.0,
+    "unit_price": 98.0,
     "unit_label": "kg",
     "mrp": 58
    }
@@ -131,22 +108,11 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 20,
+    "price": 21,
     "unit": "200 g",
-    "unit_price": 100.0,
+    "unit_price": 105.0,
     "unit_label": "kg",
     "mrp": 24
-   }
-  },
-  {
-   "name": "Beauty Green Pear",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 152,
-    "unit": "2 Pieces",
-    "mrp": 190
    }
   },
   {
@@ -155,9 +121,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 88,
+    "price": 93,
     "unit": "200 g",
-    "unit_price": 440.0,
+    "unit_price": 465.0,
     "unit_label": "kg",
     "mrp": 110
    }
@@ -174,14 +140,14 @@
    }
   },
   {
-   "name": "California Hass Medium Avocado",
+   "name": "California Hass Mini Avocado",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 75,
+    "price": 132,
     "unit": null,
-    "mrp": 94
+    "mrp": 160
    }
   },
   {
@@ -190,7 +156,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 128,
+    "price": 132,
     "unit": "2 Pieces",
     "mrp": 160
    }
@@ -211,7 +177,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 97,
+    "price": 101,
     "unit": "2 Pieces",
     "mrp": 121
    }
@@ -222,9 +188,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 176,
-    "unit": "2 Pieces x 2",
-    "mrp": 222
+    "price": 87,
+    "unit": "2 Pieces",
+    "mrp": 111
    }
   },
   {
@@ -233,24 +199,11 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 44,
+    "price": 48,
     "unit": "500 g",
-    "unit_price": 88.0,
+    "unit_price": 96.0,
     "unit_label": "kg",
     "mrp": 55
-   }
-  },
-  {
-   "name": "Diced Muskmelon",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 68,
-    "unit": "175 g",
-    "unit_price": 388.6,
-    "unit_label": "kg",
-    "mrp": 85
    }
   },
   {
@@ -259,9 +212,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 62,
+    "price": 67,
     "unit": "175 g",
-    "unit_price": 354.3,
+    "unit_price": 382.9,
     "unit_label": "kg",
     "mrp": 78
    }
@@ -297,7 +250,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 87,
+    "price": 92,
     "unit": "1 Piece",
     "mrp": 109
    }
@@ -308,7 +261,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 134,
+    "price": 138,
     "unit": "1 Piece",
     "mrp": 168
    }
@@ -319,22 +272,11 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 38,
+    "price": 39,
     "unit": "250 g",
-    "unit_price": 152.0,
+    "unit_price": 156.0,
     "unit_label": "kg",
     "mrp": 48
-   }
-  },
-  {
-   "name": "Green Apple",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 254,
-    "unit": "2 Pieces x 2",
-    "mrp": 320
    }
   },
   {
@@ -343,9 +285,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 54,
+    "price": 55,
     "unit": "200 g",
-    "unit_price": 270.0,
+    "unit_price": 275.0,
     "unit_label": "kg",
     "mrp": 68
    }
@@ -356,22 +298,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 112,
+    "price": 117,
     "unit": "3 Pieces",
     "mrp": 140
-   }
-  },
-  {
-   "name": "Guava Indian",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 62,
-    "unit": "500 g",
-    "unit_price": 124.0,
-    "unit_label": "kg",
-    "mrp": 78
    }
   },
   {
@@ -380,9 +309,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 150,
+    "price": 154,
     "unit": "200 g",
-    "unit_price": 750.0,
+    "unit_price": 770.0,
     "unit_label": "kg",
     "mrp": 188
    }
@@ -393,9 +322,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 180,
-    "unit": "1 Piece x 2",
-    "mrp": 230
+    "price": 96,
+    "unit": "1 Piece",
+    "mrp": 115
    }
   },
   {
@@ -404,9 +333,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 255,
+    "price": 263,
     "unit": "125 g",
-    "unit_price": 2040.0,
+    "unit_price": 2104.0,
     "unit_label": "kg",
     "mrp": 364
    }
@@ -417,9 +346,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 194,
+    "price": 203,
     "unit": "100 g",
-    "unit_price": 1940.0,
+    "unit_price": 2030.0,
     "unit_label": "kg",
     "mrp": 243
    }
@@ -430,22 +359,11 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 159,
+    "price": 163,
     "unit": "250 g",
-    "unit_price": 636.0,
+    "unit_price": 652.0,
     "unit_label": "kg",
     "mrp": 199
-   }
-  },
-  {
-   "name": "Imported Grapefruit",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 99,
-    "unit": "1 Piece",
-    "mrp": 124
    }
   },
   {
@@ -454,9 +372,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 61,
+    "price": 66,
     "unit": "100 g",
-    "unit_price": 610.0,
+    "unit_price": 660.0,
     "unit_label": "kg",
     "mrp": 76
    }
@@ -467,9 +385,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 94,
+    "price": 99,
     "unit": "250 g",
-    "unit_price": 376.0,
+    "unit_price": 396.0,
     "unit_label": "kg",
     "mrp": 118
    }
@@ -480,9 +398,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 112,
+    "price": 116,
     "unit": "250 g",
-    "unit_price": 448.0,
+    "unit_price": 464.0,
     "unit_label": "kg",
     "mrp": 140
    }
@@ -493,7 +411,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 53,
+    "price": 62,
     "unit": "1 Piece",
     "mrp": 66
    }
@@ -504,9 +422,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 129,
+    "price": 49,
     "unit": "200 g",
-    "unit_price": 645.0,
+    "unit_price": 245.0,
     "unit_label": "kg",
     "mrp": 224
    }
@@ -517,7 +435,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 119,
+    "price": 122,
     "unit": "4 Pieces",
     "mrp": 149
    }
@@ -528,7 +446,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 36,
+    "price": 40,
     "unit": "4 Pieces",
     "mrp": 45
    }
@@ -539,9 +457,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 263,
+    "price": 272,
     "unit": "400 g",
-    "unit_price": 657.5,
+    "unit_price": 680.0,
     "unit_label": "kg",
     "mrp": 329
    }
@@ -552,7 +470,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 142,
+    "price": 146,
     "unit": "4 Pieces",
     "mrp": 178
    }
@@ -563,7 +481,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 104,
+    "price": 106,
     "unit": "2 Pieces",
     "mrp": 130
    }
@@ -574,7 +492,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 101,
+    "price": 102,
     "unit": null,
     "mrp": 123
    }
@@ -585,9 +503,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 83,
+    "price": 88,
     "unit": "100 g",
-    "unit_price": 830.0,
+    "unit_price": 880.0,
     "unit_label": "kg",
     "mrp": 104
    }
@@ -598,7 +516,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 104,
+    "price": 109,
     "unit": "1 Pack",
     "mrp": 130
    }
@@ -609,7 +527,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 152,
+    "price": 156,
     "unit": "1 Pack",
     "mrp": 217
    }
@@ -620,20 +538,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 119,
+    "price": 115,
     "unit": "3 Pieces",
     "mrp": 149
-   }
-  },
-  {
-   "name": "Mini Red Flesh Dragon Fruit",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 97,
-    "unit": "2 Pieces",
-    "mrp": 121
    }
   },
   {
@@ -642,7 +549,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 129,
+    "price": 133,
     "unit": "1 Pack",
     "mrp": 161
    }
@@ -653,7 +560,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 77,
+    "price": 81,
     "unit": "1 Piece",
     "mrp": 96
    }
@@ -669,30 +576,6 @@
     "unit_price": 110.0,
     "unit_label": "kg",
     "mrp": 69
-   }
-  },
-  {
-   "name": "Nagpur Orange Mini Pack",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 44,
-    "unit": "200 g",
-    "unit_price": 220.0,
-    "unit_label": "kg",
-    "mrp": 55
-   }
-  },
-  {
-   "name": "Nectr Papaya Family Size",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 149,
-    "unit": "1 Piece",
-    "mrp": 194
    }
   },
   {
@@ -739,40 +622,14 @@
    }
   },
   {
-   "name": "Nectr Strawberry",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 199,
-    "unit": "180 g",
-    "unit_price": 1105.6,
-    "unit_label": "kg",
-    "mrp": 256
-   }
-  },
-  {
    "name": "Nendran Banana",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 85,
+    "price": 89,
     "unit": "3 Pieces",
     "mrp": 106
-   }
-  },
-  {
-   "name": "Ooty Strawberry",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 166,
-    "unit": "180 g",
-    "unit_price": 922.2,
-    "unit_label": "kg",
-    "mrp": 208
    }
   },
   {
@@ -781,9 +638,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 171,
+    "price": 175,
     "unit": "250 g",
-    "unit_price": 684.0,
+    "unit_price": 700.0,
     "unit_label": "kg",
     "mrp": 214
    }
@@ -794,35 +651,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 65,
+    "price": 72,
     "unit": null,
     "mrp": 81
-   }
-  },
-  {
-   "name": "Passion Fruit",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 92,
-    "unit": "250 g",
-    "unit_price": 368.0,
-    "unit_label": "kg",
-    "mrp": 115
-   }
-  },
-  {
-   "name": "Peeled Pomegranate",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 111,
-    "unit": "125 g",
-    "unit_price": 888.0,
-    "unit_label": "kg",
-    "mrp": 139
    }
   },
   {
@@ -831,7 +662,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 114,
+    "price": 119,
     "unit": "2 Pieces",
     "mrp": 143
    }
@@ -842,7 +673,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 63,
+    "price": 68,
     "unit": "1 Piece",
     "mrp": 79
    }
@@ -853,9 +684,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 87,
+    "price": 92,
     "unit": "175 g",
-    "unit_price": 497.1,
+    "unit_price": 525.7,
     "unit_label": "kg",
     "mrp": 109
    }
@@ -877,7 +708,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 102,
+    "price": 96,
     "unit": "2 Pieces",
     "mrp": 128
    }
@@ -888,9 +719,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 41,
+    "price": 44,
     "unit": "500 g",
-    "unit_price": 82.0,
+    "unit_price": 88.0,
     "unit_label": "kg",
     "mrp": 51
    }
@@ -901,22 +732,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 91,
+    "price": 96,
     "unit": "3 Pieces",
     "mrp": 114
-   }
-  },
-  {
-   "name": "Premium Raspberry By Oh Fruits",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 269,
-    "unit": "80 g",
-    "unit_price": 3362.5,
-    "unit_label": "kg",
-    "mrp": 336
    }
   },
   {
@@ -925,11 +743,11 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 299,
+    "price": 279,
     "unit": "160 g",
-    "unit_price": 1868.8,
+    "unit_price": 1743.8,
     "unit_label": "kg",
-    "mrp": 374
+    "mrp": 349
    }
   },
   {
@@ -949,7 +767,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 59,
+    "price": 66,
     "unit": "4 Pieces",
     "mrp": 74
    }
@@ -960,20 +778,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 65,
+    "price": 73,
     "unit": "1 Piece",
     "mrp": 81
-   }
-  },
-  {
-   "name": "Red Flesh Dragon Fruit Indian",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 84,
-    "unit": "1 Piece",
-    "mrp": 105
    }
   },
   {
@@ -985,17 +792,6 @@
     "price": 32,
     "unit": "4 Pieces",
     "mrp": 40
-   }
-  },
-  {
-   "name": "Robusta Banana Mini Pack",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 23,
-    "unit": "3 Pieces",
-    "mrp": 29
    }
   },
   {
@@ -1017,9 +813,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 52,
-    "unit": "1 Piece",
-    "mrp": 65
+    "price": 156,
+    "unit": "1 Piece x 3",
+    "mrp": 195
    }
   },
   {
@@ -1044,19 +840,6 @@
    }
   },
   {
-   "name": "Superplum Baby Indian Shimla Apple",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 100,
-    "unit": "500 g",
-    "unit_price": 200.0,
-    "unit_label": "kg",
-    "mrp": 125
-   }
-  },
-  {
    "name": "Superplum Indian Shimla Apple",
    "subcategory": "Fruits",
    "zepto": null,
@@ -1068,25 +851,12 @@
    }
   },
   {
-   "name": "Superplum Nagpur Orange",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 89,
-    "unit": "500 g",
-    "unit_price": 178.0,
-    "unit_label": "kg",
-    "mrp": 111
-   }
-  },
-  {
    "name": "Sweet Beauty Red Pear",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 174,
+    "price": 178,
     "unit": "2 Pieces",
     "mrp": 218
    }
@@ -1097,9 +867,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 52,
+    "price": 57,
     "unit": "500 g",
-    "unit_price": 104.0,
+    "unit_price": 114.0,
     "unit_label": "kg",
     "mrp": 65
    }
@@ -1110,7 +880,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 105,
+    "price": 113,
     "unit": "2 Pieces",
     "mrp": 131
    }
@@ -1121,9 +891,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 178,
+    "price": 182,
     "unit": "200 g",
-    "unit_price": 890.0,
+    "unit_price": 910.0,
     "unit_label": "kg",
     "mrp": 223
    }
@@ -1134,9 +904,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 129,
-    "unit": "1 Piece",
-    "mrp": 174
+    "price": 39,
+    "unit": "4 Pieces",
+    "mrp": 56
    }
   },
   {
@@ -1145,9 +915,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 192,
-    "unit": "1 Piece x 3",
-    "mrp": 246
+    "price": 66,
+    "unit": "1 Piece",
+    "mrp": 82
    }
   },
   {
@@ -1156,7 +926,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 91,
+    "price": 96,
     "unit": "2 Pieces",
     "mrp": 114
    }
@@ -1179,9 +949,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 167,
+    "price": 175,
     "unit": "95 g",
-    "unit_price": 1757.9,
+    "unit_price": 1842.1,
     "unit_label": "kg",
     "mrp": 209
    }
@@ -1192,20 +962,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 155,
+    "price": 159,
     "unit": "1 Piece",
     "mrp": 194
-   }
-  },
-  {
-   "name": "White Flesh Dragon Fruit Imported",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 202,
-    "unit": "1 Piece x 2",
-    "mrp": 256
    }
   },
   {
@@ -1214,7 +973,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 36,
+    "price": 39,
     "unit": "1 Piece",
     "mrp": 45
    }
@@ -1225,9 +984,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 122,
-    "unit": "7 Pieces x 2",
-    "mrp": 156
+    "price": 62,
+    "unit": "7 Pieces",
+    "mrp": 78
    }
   },
   {
@@ -1236,7 +995,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 109,
+    "price": 114,
     "unit": "2 Pieces",
     "mrp": 136
    }
