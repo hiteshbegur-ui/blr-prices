@@ -1,12 +1,13 @@
 {
  "sample": false,
- "updated_at": "2026-11-30T09:21:10+00:00",
+ "updated_at": "2026-11-30T11:00:06+00:00",
  "pincode": "560034",
  "platforms": {
   "zepto": {
    "ok": false,
    "count": 0,
-   "scraped_at": null
+   "scraped_at": null,
+   "blocked": true
   },
   "blinkit": {
    "ok": false,
@@ -16,8 +17,8 @@
   },
   "instamart": {
    "ok": true,
-   "count": 124,
-   "scraped_at": "2026-11-30T09:21:10+00:00"
+   "count": 135,
+   "scraped_at": "2026-11-30T11:00:06+00:00"
   }
  },
  "items": [
@@ -43,6 +44,28 @@
     "price": 99,
     "unit": "2 Pieces",
     "mrp": 124
+   }
+  },
+  {
+   "name": "Apple Pink Lady",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 151,
+    "unit": "2 Pieces",
+    "mrp": 189
+   }
+  },
+  {
+   "name": "Apple Red Delicious",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 202,
+    "unit": "2 Pieces x 2",
+    "mrp": 256
    }
   },
   {
@@ -108,11 +131,22 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 19,
+    "price": 20,
     "unit": "200 g",
-    "unit_price": 95.0,
+    "unit_price": 100.0,
     "unit_label": "kg",
     "mrp": 24
+   }
+  },
+  {
+   "name": "Beauty Green Pear",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 152,
+    "unit": "2 Pieces",
+    "mrp": 190
    }
   },
   {
@@ -188,9 +222,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 89,
-    "unit": "2 Pieces",
-    "mrp": 111
+    "price": 176,
+    "unit": "2 Pieces x 2",
+    "mrp": 222
    }
   },
   {
@@ -293,16 +327,27 @@
    }
   },
   {
+   "name": "Green Apple",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 254,
+    "unit": "2 Pieces x 2",
+    "mrp": 320
+   }
+  },
+  {
    "name": "Green Grapes",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 106,
-    "unit": "200 g x 2",
-    "unit_price": 265.0,
+    "price": 54,
+    "unit": "200 g",
+    "unit_price": 270.0,
     "unit_label": "kg",
-    "mrp": 136
+    "mrp": 68
    }
   },
   {
@@ -348,9 +393,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 92,
-    "unit": "1 Piece",
-    "mrp": 115
+    "price": 180,
+    "unit": "1 Piece x 2",
+    "mrp": 230
    }
   },
   {
@@ -478,17 +523,6 @@
    }
   },
   {
-   "name": "Juicy Red Delicious Apple",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 102,
-    "unit": "2 Pieces",
-    "mrp": 128
-   }
-  },
-  {
    "name": "Karpooravalli Banana",
    "subcategory": "Fruits",
    "zepto": null,
@@ -540,7 +574,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 98,
+    "price": 101,
     "unit": null,
     "mrp": 123
    }
@@ -592,6 +626,17 @@
    }
   },
   {
+   "name": "Mini Red Flesh Dragon Fruit",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 97,
+    "unit": "2 Pieces",
+    "mrp": 121
+   }
+  },
+  {
    "name": "Muscat Shine Green Grapes",
    "subcategory": "Fruits",
    "zepto": null,
@@ -624,6 +669,19 @@
     "unit_price": 110.0,
     "unit_label": "kg",
     "mrp": 69
+   }
+  },
+  {
+   "name": "Nagpur Orange Mini Pack",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 44,
+    "unit": "200 g",
+    "unit_price": 220.0,
+    "unit_label": "kg",
+    "mrp": 55
    }
   },
   {
@@ -742,6 +800,19 @@
    }
   },
   {
+   "name": "Passion Fruit",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 92,
+    "unit": "250 g",
+    "unit_price": 368.0,
+    "unit_label": "kg",
+    "mrp": 115
+   }
+  },
+  {
    "name": "Peeled Pomegranate",
    "subcategory": "Fruits",
    "zepto": null,
@@ -849,27 +920,16 @@
    }
   },
   {
-   "name": "Premium Robusta Banana",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 62,
-    "unit": "4 Pieces x 2",
-    "mrp": 80
-   }
-  },
-  {
    "name": "Premium Strawberry By Oh Fruits",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 279,
+    "price": 299,
     "unit": "160 g",
-    "unit_price": 1743.8,
+    "unit_price": 1868.8,
     "unit_label": "kg",
-    "mrp": 349
+    "mrp": 374
    }
   },
   {
@@ -917,6 +977,17 @@
    }
   },
   {
+   "name": "Robusta Banana",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 32,
+    "unit": "4 Pieces",
+    "mrp": 40
+   }
+  },
+  {
    "name": "Robusta Banana Mini Pack",
    "subcategory": "Fruits",
    "zepto": null,
@@ -946,9 +1017,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 156,
-    "unit": "1 Piece x 3",
-    "mrp": 195
+    "price": 52,
+    "unit": "1 Piece",
+    "mrp": 65
    }
   },
   {
@@ -1154,9 +1225,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 62,
-    "unit": "7 Pieces",
-    "mrp": 78
+    "price": 122,
+    "unit": "7 Pieces x 2",
+    "mrp": 156
    }
   },
   {
