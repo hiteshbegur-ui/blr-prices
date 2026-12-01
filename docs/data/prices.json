@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated_at": "2026-12-01T13:58:45+00:00",
+ "updated_at": "2026-12-01T16:03:56+00:00",
  "pincode": "560034",
  "platforms": {
   "zepto": {
@@ -17,11 +17,24 @@
   },
   "instamart": {
    "ok": true,
-   "count": 123,
-   "scraped_at": "2026-12-01T13:58:45+00:00"
+   "count": 213,
+   "scraped_at": "2026-12-01T16:03:56+00:00"
   }
  },
  "items": [
+  {
+   "name": "Apple Ber",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 53,
+    "unit": "500 g",
+    "unit_price": 106.0,
+    "unit_label": "kg",
+    "mrp": 66
+   }
+  },
   {
    "name": "Apple Fuji",
    "subcategory": "Fruits",
@@ -42,6 +55,28 @@
     "price": 105,
     "unit": "2 Pieces",
     "mrp": 131
+   }
+  },
+  {
+   "name": "Apple Pink Lady",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 156,
+    "unit": "2 Pieces",
+    "mrp": 195
+   }
+  },
+  {
+   "name": "Apple Red Delicious",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 208,
+    "unit": "2 Pieces x 2",
+    "mrp": 262
    }
   },
   {
@@ -75,6 +110,28 @@
     "price": 27,
     "unit": "4 Pieces",
     "mrp": 34
+   }
+  },
+  {
+   "name": "Baby Bottle Gourd",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 30,
+    "unit": "1 Piece",
+    "mrp": 38
+   }
+  },
+  {
+   "name": "Baby Green Kiwi",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 159,
+    "unit": "4 Pieces",
+    "mrp": 199
    }
   },
   {
@@ -115,6 +172,41 @@
    }
   },
   {
+   "name": "Beauty Green Pear",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 156,
+    "unit": "2 Pieces",
+    "mrp": 195
+   }
+  },
+  {
+   "name": "Beetroot",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 30,
+    "unit": "500 g",
+    "unit_price": 60.0,
+    "unit_label": "kg",
+    "mrp": 38
+   }
+  },
+  {
+   "name": "Bitter Gourd",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 44,
+    "unit": "1 Pack",
+    "mrp": 55
+   }
+  },
+  {
    "name": "Black Grapes Sharad",
    "subcategory": "Fruits",
    "zepto": null,
@@ -125,6 +217,30 @@
     "unit_price": 460.0,
     "unit_label": "kg",
     "mrp": 115
+   }
+  },
+  {
+   "name": "Black Jumbo Grapes Krishna",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 79,
+    "unit": "200 g",
+    "unit_price": 395.0,
+    "unit_label": "kg",
+    "mrp": 99
+   }
+  },
+  {
+   "name": "Blood Orange",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 122,
+    "unit": "2 Pieces",
+    "mrp": 153
    }
   },
   {
@@ -139,6 +255,17 @@
    }
   },
   {
+   "name": "Cabbage",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 24,
+    "unit": "1 Piece",
+    "mrp": 30
+   }
+  },
+  {
    "name": "California Hass Mini Avocado",
    "subcategory": "Fruits",
    "zepto": null,
@@ -147,6 +274,43 @@
     "price": 132,
     "unit": null,
     "mrp": 165
+   }
+  },
+  {
+   "name": "Carrot",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 26,
+    "unit": "500 g",
+    "unit_price": 52.0,
+    "unit_label": "kg",
+    "mrp": 33
+   }
+  },
+  {
+   "name": "Chikoo",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 50,
+    "unit": "3 Pieces",
+    "mrp": 63
+   }
+  },
+  {
+   "name": "Cluster Beans",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 21,
+    "unit": "250 g",
+    "unit_price": 84.0,
+    "unit_label": "kg",
+    "mrp": 26
    }
   },
   {
@@ -168,6 +332,17 @@
    "instamart": {
     "price": 55,
     "unit": "1 Piece"
+   }
+  },
+  {
+   "name": "Curry Leaves & Coriander Leaves",
+   "subcategory": "Leafy & Herbs",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 26,
+    "unit": null,
+    "mrp": 38
    }
   },
   {
@@ -258,6 +433,45 @@
    }
   },
   {
+   "name": "Fresh Figs",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 50,
+    "unit": "250 g",
+    "unit_price": 200.0,
+    "unit_label": "kg",
+    "mrp": 63
+   }
+  },
+  {
+   "name": "Freshcon Boiled Kabuli Chana",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 83,
+    "unit": "250 g",
+    "unit_price": 332.0,
+    "unit_label": "kg",
+    "mrp": 90
+   }
+  },
+  {
+   "name": "Freshcon Boiled Salad Mix",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 87,
+    "unit": "200 g",
+    "unit_price": 435.0,
+    "unit_label": "kg",
+    "mrp": 95
+   }
+  },
+  {
    "name": "Get Veggies Shimla Apple",
    "subcategory": "Fruits",
    "zepto": null,
@@ -267,6 +481,19 @@
     "unit": "500 g",
     "unit_price": 400.0,
     "unit_label": "kg"
+   }
+  },
+  {
+   "name": "Ginger",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 31,
+    "unit": "200 g",
+    "unit_price": 155.0,
+    "unit_label": "kg",
+    "mrp": 39
    }
   },
   {
@@ -302,6 +529,41 @@
     "unit_price": 156.0,
     "unit_label": "kg",
     "mrp": 49
+   }
+  },
+  {
+   "name": "Green Apple",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 262,
+    "unit": "2 Pieces x 2",
+    "mrp": 330
+   }
+  },
+  {
+   "name": "Green Chilli",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 15,
+    "unit": "100 g",
+    "unit_price": 150.0,
+    "unit_label": "kg",
+    "mrp": 19
+   }
+  },
+  {
+   "name": "Green Cucumber",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 16,
+    "unit": "2 Pieces",
+    "mrp": 20
    }
   },
   {
@@ -342,6 +604,19 @@
    }
   },
   {
+   "name": "Haricot Beans",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 16,
+    "unit": "250 g",
+    "unit_price": 64.0,
+    "unit_label": "kg",
+    "mrp": 20
+   }
+  },
+  {
    "name": "Ice Apple",
    "subcategory": "Fruits",
    "zepto": null,
@@ -360,9 +635,20 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 95,
-    "unit": "1 Piece",
-    "mrp": 119
+    "price": 276,
+    "unit": "1 Piece x 3",
+    "mrp": 357
+   }
+  },
+  {
+   "name": "Imported Black Grapes",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 131,
+    "unit": "1 Pack",
+    "mrp": 164
    }
   },
   {
@@ -466,6 +752,30 @@
    }
   },
   {
+   "name": "Imported Snacky Apple",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 139,
+    "unit": "4 Pieces",
+    "mrp": 174
+   }
+  },
+  {
+   "name": "Indian Blueberries",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 219,
+    "unit": "120 g",
+    "unit_price": 1825.0,
+    "unit_label": "kg",
+    "mrp": 274
+   }
+  },
+  {
    "name": "Indian Litchi No Stem",
    "subcategory": "Fruits",
    "zepto": null,
@@ -476,6 +786,19 @@
     "unit_price": 1025.0,
     "unit_label": "kg",
     "mrp": 256
+   }
+  },
+  {
+   "name": "Indian Raspberry",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 203,
+    "unit": "80 g",
+    "unit_price": 2537.5,
+    "unit_label": "kg",
+    "mrp": 254
    }
   },
   {
@@ -509,6 +832,19 @@
     "price": 35,
     "unit": "4 Pieces",
     "mrp": 44
+   }
+  },
+  {
+   "name": "Kateri Brinjal",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 20,
+    "unit": "250 g",
+    "unit_price": 80.0,
+    "unit_label": "kg",
+    "mrp": 25
    }
   },
   {
@@ -552,9 +888,35 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 176,
+    "price": 101,
     "unit": null,
-    "mrp": 220
+    "mrp": 126
+   }
+  },
+  {
+   "name": "Lady'S Finger",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 19,
+    "unit": "250 g",
+    "unit_price": 76.0,
+    "unit_label": "kg",
+    "mrp": 24
+   }
+  },
+  {
+   "name": "Lemon",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 37,
+    "unit": "200 g",
+    "unit_price": 185.0,
+    "unit_label": "kg",
+    "mrp": 46
    }
   },
   {
@@ -571,6 +933,28 @@
    }
   },
   {
+   "name": "Mahabaleshwar Mulberry",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 111,
+    "unit": "1 Pack",
+    "mrp": 139
+   }
+  },
+  {
+   "name": "Mahabaleshwar Strawberry",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 134,
+    "unit": "1 Pack",
+    "mrp": 191
+   }
+  },
+  {
    "name": "Mandarin Orange",
    "subcategory": "Fruits",
    "zepto": null,
@@ -579,6 +963,17 @@
     "price": 115,
     "unit": "3 Pieces",
     "mrp": 144
+   }
+  },
+  {
+   "name": "Mini Red Flesh Dragon Fruit",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 101,
+    "unit": "2 Pieces",
+    "mrp": 126
    }
   },
   {
@@ -630,6 +1025,50 @@
    }
   },
   {
+   "name": "Nectr Imported Green Pear",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 139,
+    "unit": "1 Piece",
+    "mrp": 181
+   }
+  },
+  {
+   "name": "Nectr Papaya Family Size",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 123,
+    "unit": "1 Piece",
+    "mrp": 194
+   }
+  },
+  {
+   "name": "Nectr Papaya Single Serve",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 73,
+    "unit": "1 Piece",
+    "mrp": 119
+   }
+  },
+  {
+   "name": "Nectr Pineapple Serves Two",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 69,
+    "unit": "1 Piece",
+    "mrp": 131
+   }
+  },
+  {
    "name": "Nectr Pineapple Single Serve",
    "subcategory": "Fruits",
    "zepto": null,
@@ -651,6 +1090,41 @@
    }
   },
   {
+   "name": "Nectr Royal Gala Apple Large",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 65,
+    "unit": "1 Piece",
+    "mrp": 224
+   }
+  },
+  {
+   "name": "Nectr Strawberry",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 199,
+    "unit": "180 g",
+    "unit_price": 1105.6,
+    "unit_label": "kg",
+    "mrp": 256
+   }
+  },
+  {
+   "name": "Nectr Valencia Orange",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 89,
+    "unit": "2 Pieces",
+    "mrp": 124
+   }
+  },
+  {
    "name": "Nendran Banana",
    "subcategory": "Fruits",
    "zepto": null,
@@ -659,6 +1133,19 @@
     "price": 82,
     "unit": "3 Pieces",
     "mrp": 103
+   }
+  },
+  {
+   "name": "Onion",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 70,
+    "unit": "1 kg",
+    "unit_price": 70.0,
+    "unit_label": "kg",
+    "mrp": 88
    }
   },
   {
@@ -672,6 +1159,19 @@
     "unit_price": 3575.0,
     "unit_label": "kg",
     "mrp": 358
+   }
+  },
+  {
+   "name": "Ooty Carrot",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 23,
+    "unit": "250 g",
+    "unit_price": 92.0,
+    "unit_label": "kg",
+    "mrp": 29
    }
   },
   {
@@ -712,16 +1212,40 @@
    }
   },
   {
+   "name": "Passion Fruit",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 96,
+    "unit": "250 g",
+    "unit_price": 384.0,
+    "unit_label": "kg",
+    "mrp": 120
+   }
+  },
+  {
    "name": "Peeled Pomegranate",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 115,
+    "price": 45,
     "unit": "125 g",
-    "unit_price": 920.0,
+    "unit_price": 360.0,
     "unit_label": "kg",
     "mrp": 144
+   }
+  },
+  {
+   "name": "Persimmon",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 122,
+    "unit": "2 Pieces",
+    "mrp": 153
    }
   },
   {
@@ -730,9 +1254,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 92,
+    "price": 35,
     "unit": "175 g",
-    "unit_price": 525.7,
+    "unit_price": 200.0,
     "unit_label": "kg",
     "mrp": 115
    }
@@ -762,6 +1286,19 @@
    }
   },
   {
+   "name": "Pluckk Pineapple Slice",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 86,
+    "unit": "200 g",
+    "unit_price": 430.0,
+    "unit_label": "kg",
+    "mrp": 107
+   }
+  },
+  {
    "name": "Pomegranate",
    "subcategory": "Fruits",
    "zepto": null,
@@ -783,6 +1320,19 @@
     "unit_price": 76.0,
     "unit_label": "kg",
     "mrp": 48
+   }
+  },
+  {
+   "name": "Potato",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 37,
+    "unit": "1 kg",
+    "unit_price": 37.0,
+    "unit_label": "kg",
+    "mrp": 46
    }
   },
   {
@@ -817,9 +1367,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 44,
-    "unit": "1 Piece",
-    "mrp": 55
+    "price": 85,
+    "unit": "2 Pieces",
+    "mrp": 106
    }
   },
   {
@@ -896,9 +1446,19 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 53,
-    "unit": "1 Piece",
-    "mrp": 66
+    "price": 159,
+    "unit": "1 Piece x 3",
+    "mrp": 198
+   }
+  },
+  {
+   "name": "Snacky Indian Apple Mini Pack",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 55,
+    "unit": "2 Pieces"
    }
   },
   {
@@ -913,6 +1473,19 @@
    }
   },
   {
+   "name": "Sugarcane Diced By Urban Harvest",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 53,
+    "unit": "175 g",
+    "unit_price": 302.9,
+    "unit_label": "kg",
+    "mrp": 66
+   }
+  },
+  {
    "name": "Sun Gold Kiwi",
    "subcategory": "Fruits",
    "zepto": null,
@@ -921,6 +1494,17 @@
     "price": 153,
     "unit": "2 Pieces",
     "mrp": 191
+   }
+  },
+  {
+   "name": "Sun Melon",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 65,
+    "unit": "1 Piece",
+    "mrp": 81
    }
   },
   {
@@ -1040,6 +1624,17 @@
    }
   },
   {
+   "name": "Unchopped Red Tender Coconut",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 324,
+    "unit": "1 Piece x 3",
+    "mrp": 408
+   }
+  },
+  {
    "name": "Valencia Orange",
    "subcategory": "Fruits",
    "zepto": null,
@@ -1060,6 +1655,44 @@
     "unit": "200 g",
     "unit_price": 1350.0,
     "unit_label": "kg"
+   }
+  },
+  {
+   "name": "Very Berry Fruits Frozen Raspberry",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 350,
+    "unit": "150 g",
+    "unit_price": 2333.3,
+    "unit_label": "kg"
+   }
+  },
+  {
+   "name": "Water Chestnut",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 60,
+    "unit": "200 g",
+    "unit_price": 300.0,
+    "unit_label": "kg",
+    "mrp": 75
+   }
+  },
+  {
+   "name": "Westfalia Guacamole Classic",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 180,
+    "unit": "95 g",
+    "unit_price": 1894.7,
+    "unit_label": "kg",
+    "mrp": 225
    }
   },
   {
@@ -1092,9 +1725,19 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 208,
-    "unit": "1 Piece x 2",
-    "mrp": 262
+    "price": 105,
+    "unit": "1 Piece",
+    "mrp": 131
+   }
+  },
+  {
+   "name": "White Radish",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 36,
+    "unit": "2 Pieces"
    }
   },
   {
@@ -1103,7 +1746,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 39,
+    "price": 15,
     "unit": "1 Piece",
     "mrp": 49
    }
@@ -1114,9 +1757,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 66,
-    "unit": "7 Pieces",
-    "mrp": 83
+    "price": 130,
+    "unit": "7 Pieces x 2",
+    "mrp": 166
    }
   },
   {
