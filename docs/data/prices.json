@@ -1,13 +1,12 @@
 {
  "sample": false,
- "updated_at": "2026-12-02T16:03:32+00:00",
+ "updated_at": "2026-12-02T19:45:05+00:00",
  "pincode": "560034",
  "platforms": {
   "zepto": {
    "ok": false,
    "count": 0,
-   "scraped_at": null,
-   "blocked": true
+   "scraped_at": null
   },
   "blinkit": {
    "ok": false,
@@ -17,22 +16,20 @@
   },
   "instamart": {
    "ok": true,
-   "count": 35,
-   "scraped_at": "2026-12-02T16:03:32+00:00"
+   "count": 36,
+   "scraped_at": "2026-12-02T19:45:05+00:00"
   }
  },
  "items": [
   {
-   "name": "Bangalore Blue Grapes",
+   "name": "Baby Yelakki Banana",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 19,
-    "unit": "200 g",
-    "unit_price": 95.0,
-    "unit_label": "kg",
-    "mrp": 24
+    "price": 64,
+    "unit": "10 Pieces",
+    "mrp": 80
    }
   },
   {
@@ -162,19 +159,6 @@
    }
   },
   {
-   "name": "Indian Blueberries",
-   "subcategory": "Exotics",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 219,
-    "unit": "120 g",
-    "unit_price": 1825.0,
-    "unit_label": "kg",
-    "mrp": 274
-   }
-  },
-  {
    "name": "Indian Snacky Apple",
    "subcategory": "Fruits",
    "zepto": null,
@@ -186,17 +170,6 @@
    }
   },
   {
-   "name": "Juicy Red Delicious Apple",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 105,
-    "unit": "2 Pieces",
-    "mrp": 131
-   }
-  },
-  {
    "name": "Kinnaur Apple",
    "subcategory": "Fruits",
    "zepto": null,
@@ -205,6 +178,17 @@
     "price": 146,
     "unit": "4 Pieces",
     "mrp": 183
+   }
+  },
+  {
+   "name": "Kiran Watermelon",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 101,
+    "unit": null,
+    "mrp": 126
    }
   },
   {
@@ -246,9 +230,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 56,
+    "price": 57,
     "unit": "500 g",
-    "unit_price": 112.0,
+    "unit_price": 114.0,
     "unit_label": "kg",
     "mrp": 71
    }
@@ -278,6 +262,17 @@
    }
   },
   {
+   "name": "Organic Certified Sambar Cucumber",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 106,
+    "unit": "2 Pieces",
+    "mrp": 133
+   }
+  },
+  {
    "name": "Papaya",
    "subcategory": "Fruits",
    "zepto": null,
@@ -300,17 +295,6 @@
    }
   },
   {
-   "name": "Red Diamond Guava",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 74,
-    "unit": "1 Piece",
-    "mrp": 93
-   }
-  },
-  {
    "name": "Robusta Banana",
    "subcategory": "Fruits",
    "zepto": null,
@@ -322,12 +306,23 @@
    }
   },
   {
+   "name": "Sun Gold Kiwi",
+   "subcategory": "Exotics",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 153,
+    "unit": "2 Pieces",
+    "mrp": 191
+   }
+  },
+  {
    "name": "Sweet Royal Gala Apple",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 115,
+    "price": 95,
     "unit": "2 Pieces",
     "mrp": 144
    }
@@ -352,17 +347,6 @@
     "price": 95,
     "unit": "2 Pieces",
     "mrp": 119
-   }
-  },
-  {
-   "name": "Yelakki Banana",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 66,
-    "unit": "7 Pieces",
-    "mrp": 83
    }
   }
  ]
