@@ -1,12 +1,13 @@
 {
  "sample": false,
- "updated_at": "2026-12-06T08:42:55+00:00",
+ "updated_at": "2026-12-06T10:45:10+00:00",
  "pincode": "560034",
  "platforms": {
   "zepto": {
    "ok": false,
    "count": 0,
-   "scraped_at": null
+   "scraped_at": null,
+   "blocked": true
   },
   "blinkit": {
    "ok": false,
@@ -16,8 +17,8 @@
   },
   "instamart": {
    "ok": true,
-   "count": 101,
-   "scraped_at": "2026-12-06T08:42:55+00:00"
+   "count": 97,
+   "scraped_at": "2026-12-06T10:45:10+00:00"
   }
  },
  "items": [
@@ -438,9 +439,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 38,
-    "unit": "1 Piece",
-    "mrp": 48
+    "price": 74,
+    "unit": "1 Piece x 2",
+    "mrp": 96
    }
   },
   {
@@ -462,9 +463,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 32,
-    "unit": "1 Piece",
-    "mrp": 40
+    "price": 62,
+    "unit": "1 Piece x 2",
+    "mrp": 80
    }
   },
   {
@@ -499,9 +500,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 134,
-    "unit": "1 Piece x 2",
-    "mrp": 170
+    "price": 68,
+    "unit": "1 Piece",
+    "mrp": 85
    }
   },
   {
@@ -738,17 +739,6 @@
    }
   },
   {
-   "name": "Mini Red Flesh Dragon Fruit",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 101,
-    "unit": "2 Pieces",
-    "mrp": 126
-   }
-  },
-  {
    "name": "Muscat Shine Green Grapes",
    "subcategory": "Fruits",
    "zepto": null,
@@ -859,11 +849,11 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 279,
+    "price": 299,
     "unit": "160 g",
-    "unit_price": 1743.8,
+    "unit_price": 1868.8,
     "unit_label": "kg",
-    "mrp": 349
+    "mrp": 374
    }
   },
   {
