@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated_at": "2026-12-09T17:20:18+00:00",
+ "updated_at": "2026-12-09T18:50:30+00:00",
  "pincode": "560034",
  "platforms": {
   "zepto": {
@@ -16,8 +16,8 @@
    "blocked": true
   },
   "instamart": {
-   "ok": true,
-   "count": 403,
+   "ok": false,
+   "count": 0,
    "scraped_at": "2026-12-09T17:20:18+00:00"
   }
  },
