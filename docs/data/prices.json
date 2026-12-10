@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated_at": "2026-12-10T11:29:59+00:00",
+ "updated_at": "2026-12-10T13:25:14+00:00",
  "pincode": "560034",
  "platforms": {
   "zepto": {
@@ -18,7 +18,7 @@
   "instamart": {
    "ok": true,
    "count": 45,
-   "scraped_at": "2026-12-10T11:29:59+00:00"
+   "scraped_at": "2026-12-10T13:25:14+00:00"
   }
  },
  "items": [
@@ -47,19 +47,6 @@
    }
   },
   {
-   "name": "Bangalore Blue Grapes",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 20,
-    "unit": "200 g",
-    "unit_price": 100.0,
-    "unit_label": "kg",
-    "mrp": 25
-   }
-  },
-  {
    "name": "Black Grapes Sharad",
    "subcategory": "Fruits",
    "zepto": null,
@@ -73,14 +60,36 @@
    }
   },
   {
-   "name": "Chikoo",
+   "name": "Blood Orange",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
+    "price": 125,
+    "unit": "2 Pieces",
+    "mrp": 156
+   }
+  },
+  {
+   "name": "Bobby Muskmelon",
+   "subcategory": "Vegetables",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
     "price": 45,
-    "unit": "3 Pieces",
+    "unit": "1 Piece",
     "mrp": 56
+   }
+  },
+  {
+   "name": "California Hass Medium Avocado",
+   "subcategory": "Exotics",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 81,
+    "unit": null,
+    "mrp": 101
    }
   },
   {
@@ -100,22 +109,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 162,
-    "unit": "2 Pieces x 2",
-    "mrp": 206
-   }
-  },
-  {
-   "name": "Daily Juice Sweet Lime",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 49,
-    "unit": "500 g",
-    "unit_price": 98.0,
-    "unit_label": "kg",
-    "mrp": 61
+    "price": 82,
+    "unit": "2 Pieces",
+    "mrp": 103
    }
   },
   {
@@ -132,6 +128,17 @@
    }
   },
   {
+   "name": "Daily Pomegranate",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 204,
+    "unit": "3 Pieces x 2",
+    "mrp": 256
+   }
+  },
+  {
    "name": "Fresh Figs",
    "subcategory": "Vegetables",
    "zepto": null,
@@ -145,19 +152,6 @@
    }
   },
   {
-   "name": "Gooseberry",
-   "subcategory": "Vegetables",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 35,
-    "unit": "250 g",
-    "unit_price": 140.0,
-    "unit_label": "kg",
-    "mrp": 44
-   }
-  },
-  {
    "name": "Green Grapes",
    "subcategory": "Fruits",
    "zepto": null,
@@ -168,28 +162,6 @@
     "unit_price": 265.0,
     "unit_label": "kg",
     "mrp": 66
-   }
-  },
-  {
-   "name": "Green Kiwi",
-   "subcategory": "Exotics",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 123,
-    "unit": "3 Pieces",
-    "mrp": 154
-   }
-  },
-  {
-   "name": "Imported Avocado - Tanzania",
-   "subcategory": "Exotics",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 94,
-    "unit": "1 Piece",
-    "mrp": 118
    }
   },
   {
@@ -219,17 +191,6 @@
    }
   },
   {
-   "name": "Imported Snacky Apple",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 142,
-    "unit": "4 Pieces",
-    "mrp": 178
-   }
-  },
-  {
    "name": "Indian Snacky Apple",
    "subcategory": "Fruits",
    "zepto": null,
@@ -254,6 +215,17 @@
    }
   },
   {
+   "name": "Kinnaur Apple",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 157,
+    "unit": "4 Pieces",
+    "mrp": 196
+   }
+  },
+  {
    "name": "Kiran Watermelon",
    "subcategory": "Vegetables",
    "zepto": null,
@@ -273,17 +245,6 @@
     "price": 109,
     "unit": "1 Pack",
     "mrp": 136
-   }
-  },
-  {
-   "name": "Mahabaleshwar Strawberry",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 139,
-    "unit": "1 Pack",
-    "mrp": 199
    }
   },
   {
@@ -320,6 +281,17 @@
    }
   },
   {
+   "name": "Nectr Pineapple Single Serve",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 49,
+    "unit": "1 Piece",
+    "mrp": 94
+   }
+  },
+  {
    "name": "Persimmon",
    "subcategory": "Vegetables",
    "zepto": null,
@@ -331,17 +303,6 @@
    }
   },
   {
-   "name": "Pomegranate",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 78,
-    "unit": "2 Pieces",
-    "mrp": 98
-   }
-  },
-  {
    "name": "Premium Thai Guava",
    "subcategory": "Fruits",
    "zepto": null,
@@ -350,6 +311,17 @@
     "price": 43,
     "unit": "1 Piece",
     "mrp": 53
+   }
+  },
+  {
+   "name": "Red Banana",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 68,
+    "unit": "4 Pieces",
+    "mrp": 85
    }
   },
   {
@@ -375,6 +347,16 @@
    }
   },
   {
+   "name": "Snacky Indian Apple Mini Pack",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 59,
+    "unit": "2 Pieces"
+   }
+  },
+  {
    "name": "Sun Gold Kiwi",
    "subcategory": "Exotics",
    "zepto": null,
@@ -383,6 +365,17 @@
     "price": 150,
     "unit": "2 Pieces",
     "mrp": 188
+   }
+  },
+  {
+   "name": "Superplum Premium Pomegranate",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 161,
+    "unit": "2 Pieces",
+    "mrp": 201
    }
   },
   {
@@ -413,9 +406,20 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 186,
-    "unit": "1 Piece x 3",
-    "mrp": 237
+    "price": 64,
+    "unit": "1 Piece",
+    "mrp": 79
+   }
+  },
+  {
+   "name": "Valencia Orange",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 188,
+    "unit": "2 Pieces x 2",
+    "mrp": 238
    }
   }
  ]
