@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated_at": "2026-12-10T13:25:14+00:00",
+ "updated_at": "2026-12-10T15:32:22+00:00",
  "pincode": "560034",
  "platforms": {
   "zepto": {
@@ -18,7 +18,7 @@
   "instamart": {
    "ok": true,
    "count": 45,
-   "scraped_at": "2026-12-10T13:25:14+00:00"
+   "scraped_at": "2026-12-10T15:32:22+00:00"
   }
  },
  "items": [
@@ -71,25 +71,14 @@
    }
   },
   {
-   "name": "Bobby Muskmelon",
-   "subcategory": "Vegetables",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 45,
-    "unit": "1 Piece",
-    "mrp": 56
-   }
-  },
-  {
-   "name": "California Hass Medium Avocado",
+   "name": "California Hass Regular Avocado",
    "subcategory": "Exotics",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 81,
+    "price": 91,
     "unit": null,
-    "mrp": 101
+    "mrp": 114
    }
   },
   {
@@ -115,6 +104,19 @@
    }
   },
   {
+   "name": "Daily Juice Sweet Lime",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 49,
+    "unit": "500 g",
+    "unit_price": 98.0,
+    "unit_label": "kg",
+    "mrp": 61
+   }
+  },
+  {
    "name": "Daily Kinnow Orange",
    "subcategory": "Fruits",
    "zepto": null,
@@ -125,17 +127,6 @@
     "unit_price": 109.1,
     "unit_label": "kg",
     "mrp": 75
-   }
-  },
-  {
-   "name": "Daily Pomegranate",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 204,
-    "unit": "3 Pieces x 2",
-    "mrp": 256
    }
   },
   {
@@ -162,6 +153,17 @@
     "unit_price": 265.0,
     "unit_label": "kg",
     "mrp": 66
+   }
+  },
+  {
+   "name": "Imported Avocado - Tanzania",
+   "subcategory": "Exotics",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 273,
+    "unit": "1 Piece x 3",
+    "mrp": 354
    }
   },
   {
@@ -242,7 +244,7 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 109,
+    "price": 44,
     "unit": "1 Pack",
     "mrp": 136
    }
@@ -303,6 +305,41 @@
    }
   },
   {
+   "name": "Pomegranate",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 78,
+    "unit": "2 Pieces",
+    "mrp": 98
+   }
+  },
+  {
+   "name": "Poovan Banana",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 41,
+    "unit": "500 g",
+    "unit_price": 82.0,
+    "unit_label": "kg",
+    "mrp": 51
+   }
+  },
+  {
+   "name": "Premium Robusta Banana",
+   "subcategory": "Fruits",
+   "zepto": null,
+   "blinkit": null,
+   "instamart": {
+    "price": 24,
+    "unit": "4 Pieces x 2",
+    "mrp": 82
+   }
+  },
+  {
    "name": "Premium Thai Guava",
    "subcategory": "Fruits",
    "zepto": null,
@@ -336,24 +373,14 @@
    }
   },
   {
-   "name": "Robusta Banana",
-   "subcategory": "Fruits",
-   "zepto": null,
-   "blinkit": null,
-   "instamart": {
-    "price": 33,
-    "unit": "4 Pieces",
-    "mrp": 41
-   }
-  },
-  {
    "name": "Snacky Indian Apple Mini Pack",
    "subcategory": "Fruits",
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 59,
-    "unit": "2 Pieces"
+    "price": 19,
+    "unit": "2 Pieces",
+    "mrp": 59
    }
   },
   {
@@ -417,9 +444,9 @@
    "zepto": null,
    "blinkit": null,
    "instamart": {
-    "price": 188,
-    "unit": "2 Pieces x 2",
-    "mrp": 238
+    "price": 95,
+    "unit": "2 Pieces",
+    "mrp": 119
    }
   }
  ]
